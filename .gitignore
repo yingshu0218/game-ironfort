@@ -1,0 +1,16 @@
+# Dependencies, generated assets, and local builds
+node_modules/
+dist/
+.vite/
+coverage/
+*.log
+
+# Local configuration and hosting state
+.env
+.env.*
+!.env.example
+*.local
+.openai/
+.DS_Store
+__pycache__/
+*.pyc
